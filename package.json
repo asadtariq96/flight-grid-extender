@@ -1,0 +1,33 @@
+{
+  "name": "flight-grid-extender",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Expand the Google Flights price calendar into a 30x30 departure-by-return price matrix.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "e2e": "playwright test",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "preview": "node scripts/preview.mjs",
+    "screenshot": "node scripts/build.mjs && node scripts/screenshot.mjs",
+    "bench": "node scripts/build.mjs && node scripts/bench.mjs",
+    "verify": "npm run lint && npm run test && npm run build && npm run e2e"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.2",
+    "@vitest/coverage-v8": "^5.1.2",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "jsdom": "^31.0.1",
+    "prettier": "^3.10.2",
+    "vitest": "^5.1.2"
+  }
+}

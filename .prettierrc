@@ -1,0 +1,12 @@
+{
+  "singleQuote": true,
+  "printWidth": 110,
+  "trailingComma": "all",
+  "arrowParens": "always",
+  "overrides": [
+    {
+      "files": ["*.md"],
+      "options": { "printWidth": 90, "proseWrap": "preserve" }
+    }
+  ]
+}

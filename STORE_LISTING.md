@@ -18,11 +18,22 @@ Grid Extender adds a "Show 30 days" button to the price-insights dialog that bui
 30×30 departure-by-return price matrix.
 
 Features
-• 30×30 grid of round-trip prices, fetched in parallel (a couple of seconds).
-• Color coding: cheapest, low, normal, and high fares.
+• 30×30 grid of round-trip prices, fetched in parallel (about a second).
+• Cheapest fare highlighted, most expensive 10% flagged, and an optional heatmap
+  that ranks every fare in the grid.
+• Keyboard navigation: arrow keys move, Home/End jump to the row edges, Enter
+  selects, Escape closes.
 • Weekday labels with Friday/Saturday/Sunday highlighting.
 • Pinned row/column headers so dates stay visible while you scroll.
+• Light and dark themes that match the page.
 • Click any price to rerun the search for that exact departure/return pair.
+
+What's new in 1.2.0
+• Rebuilt on a tested core: 164 automated tests plus a browser end-to-end test.
+• Heatmap view and full keyboard support.
+• Closing the panel now cancels any requests still in flight.
+• Faster: the grid is built once and filled in place, with a single set of event
+  handlers instead of thousands.
 
 Privacy
 Collects and transmits no user data. No analytics, no tracking, no remote code. It
